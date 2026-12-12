@@ -1,0 +1,8 @@
+{
+  "name": "مساهمات ثاني الثانوي · شباب الهمة",
+  "description": "بوابة الطالب لمتابعة المساهمات الأسبوعية لصندوق الفصل الدراسي بالفرنك الأفريقي (FCFA) — شباب الهمة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
